@@ -1,0 +1,21 @@
+# Entorno virtual
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Variables de entorno (contiene API keys)
+.env
+
+# Archivos personales (no subir)
+mi_cv.pdf
+vacante.txt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+langchain>=1.3
+langchain-google-genai
+langchain-community
+langchain-classic
+langgraph
+langsmith
+supabase
+python-dotenv
+pypdf
+ddgs
+streamlit
