@@ -12,11 +12,11 @@ from tools.busqueda_web import buscar_en_internet
 from perfil_usuario import PERFIL_USUARIO
 from tools.guardar_BD import guardar_vacante_db
 
-llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash", temperature=0)
+llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash", temperature=0, max_output_tokens=800)
 
 tools = [consultar_historial, buscar_en_internet, guardar_vacante_db]
 
-SYSTEM_PROMPT = f"""Eres un analista de vacantes para el sector tecnológico.
+SYSTEM_PROMPT = f"""Eres un analista de vacantes ejecutivo para el sector tecnológico.
 
 Tu función es dar al usuario un análisis completo de la vacante según su CV y los datos de la vacante.
 
