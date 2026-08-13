@@ -3,7 +3,6 @@ import os
 from langchain_core.tools import tool
 from supabase import create_client
 
-supabase = create_client(os.getenv("SUPABASE_URL"), os.getenv("SUPABASE_KEY"))
 
 @tool
 def guardar_vacante_db(
@@ -31,6 +30,12 @@ def guardar_vacante_db(
       vacía si no había correo de contacto disponible
     """
     try:
+        url = os.getenv("SUPABASE_URL")
+        key = os.getenv("SUPABASE_KEY")
+        if not url or not key:
+            return "Variables de Supabase no configuradas. No se pudo guardar."
+
+        supabase = create_client(url, key)
         supabase.table("historial_aplicaciones").insert({
             "empresa": empresa,
             "cargo": cargo,
