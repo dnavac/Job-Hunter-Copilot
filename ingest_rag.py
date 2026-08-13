@@ -101,9 +101,9 @@ def ingestar_conocimiento():
     documentos = []
     
     # 1. Cargar CV
-    cv_file = Path(__file__).parent / "mi_cv.pdf"
+    cv_file = DATA_DIR / "mi_cv.pdf" if (DATA_DIR / "mi_cv.pdf").exists() else Path(__file__).parent / "mi_cv.pdf"
     cv_docs = cargar_cv(cv_file)
-    print(f"📄 CV cargado: {len(cv_docs)} documento(s)")
+    print(f"📄 CV cargado ({cv_file.name}): {len(cv_docs)} documento(s)")
     documentos.extend(cv_docs)
     
     # 2. Cargar Resumen
