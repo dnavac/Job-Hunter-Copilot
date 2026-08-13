@@ -1,0 +1,11 @@
+Tu CV completo en formato PDF.
+
+Este archivo es procesado automáticamente por 'perfil_usuario.py' al iniciar la aplicación.
+También es ingestado en la base de datos RAG por 'ingest_rag.py' para permitir al agente
+recuperar fragmentos específicos de tu experiencia durante las búsquedas semánticas.
+
+NOMBRE DEL ARCHIVO REQUERIDO: mi_cv.pdf
+
+Cómo obtenerlo:
+- Exporta tu CV desde Word, Canva, Notion u otro editor a formato PDF.
+- Asegúrate de que el texto sea seleccionable (no una imagen escaneada).

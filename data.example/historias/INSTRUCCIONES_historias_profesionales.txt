@@ -1,0 +1,23 @@
+Empresa	Cargo	Periodo	Historia / Tarea	Resultado / Logro	Tecnologias	Tipo
+Empresa XYZ	Desarrollador Backend	2023-01 a 2024-06	Rediseñé el módulo de reportes que generaba timeouts en producción	Reduje el tiempo de generación de reportes de 45s a 2s optimizando las consultas SQL con índices y vistas materializadas	PostgreSQL, PHP, Symfony	Optimización
+Empresa XYZ	Desarrollador Backend	2023-06	Implementé integración de pagos con PSE y tarjeta de crédito	La integración procesó exitosamente 10.000+ transacciones en el primer mes sin errores	PHP, API REST, Wompi	Integración
+Empresa ABC	Desarrollador Full Stack	2022-01 a 2022-12	Automaticé la generación de reportes mensuales que antes tomaba 3 horas	El proceso ahora se ejecuta automáticamente en 5 minutos con n8n y Python	n8n, Python, Excel, PostgreSQL	Automatización
+Empresa ABC	Desarrollador Full Stack	2022-06	Lideré la migración de la base de datos de MySQL a PostgreSQL	Migración exitosa de 2M de registros sin downtime y mejora del 30% en rendimiento de queries	MySQL, PostgreSQL, Python	Migración
+
+------------------------------------------------------------
+INSTRUCCIONES PARA TI:
+Este archivo es la FUENTE MÁS VALIOSA del RAG. 
+Cada fila es una historia laboral o logro que el agente puede recuperar cuando una vacante
+pida experiencia específica (ej. "optimización SQL", "automatización de procesos", "integraciones API").
+
+Columnas recomendadas:
+  - Empresa: nombre de la empresa
+  - Cargo: tu cargo en esa empresa
+  - Periodo: fechas (ej. 2023-01 a 2024-06)
+  - Historia / Tarea: descripción de lo que hiciste
+  - Resultado / Logro: el impacto medible (con números si puedes)
+  - Tecnologias: herramientas usadas
+  - Tipo: categoría (Optimización, Automatización, Integración, Liderazgo, etc.)
+
+Guarda el archivo en: data/historias/historias_profesionales.xlsx
+Puedes tener múltiples archivos .xlsx en esa carpeta; todos serán ingestados.

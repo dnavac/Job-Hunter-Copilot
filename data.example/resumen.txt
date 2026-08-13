@@ -1,0 +1,25 @@
+Diego Andrés Navarro Cano
+Tecnólogo en Desarrollo de Software | Ingeniero de Sistemas
+
+Soy desarrollador backend con experiencia en automatización de procesos,
+optimización de sistemas y desarrollo de soluciones tecnológicas que generan eficiencias.
+
+Experiencia clave:
+- Desarrollo backend con PHP (Symfony), Python y JavaScript
+- Automatización de flujos con n8n y scripts Python
+- Optimización de bases de datos SQL (PostgreSQL, SQL Server, MongoDB)
+- Desarrollo e integración de APIs REST
+- Implementación de agentes IA con LangChain y modelos Gemini / OpenAI
+
+Me apasiona encontrar soluciones donde la tecnología y la automatización reduzcan el trabajo
+manual y aumenten el impacto del equipo.
+
+------------------------------------------------------------
+INSTRUCCIONES PARA TI:
+Reemplaza este contenido con tu propio resumen profesional.
+Puedes incluir:
+  - Tu cargo/perfil profesional actual
+  - Tus tecnologías principales
+  - Tu propuesta de valor como candidato
+  - Tus fortalezas clave
+Guarda este archivo como: data/resumen.txt
