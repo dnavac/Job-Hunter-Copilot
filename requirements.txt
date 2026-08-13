@@ -9,3 +9,7 @@ python-dotenv
 pypdf
 ddgs
 streamlit
+chromadb
+langchain-chroma
+pandas
+openpyxl

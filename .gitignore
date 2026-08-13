@@ -11,6 +11,8 @@ __pycache__/
 # Archivos personales (no subir)
 mi_cv.pdf
 vacante.txt
+data/
+chroma_db/
 
 # IDE
 .vscode/
