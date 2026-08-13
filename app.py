@@ -66,7 +66,7 @@ st.markdown("""
     <h1>🤖 Job Hunter Copilot</h1>
     <p>Tu analista de vacantes con IA · Powered by Gemini + LangChain</p>
     <div>
-        <span class="badge">🧠 Gemini 2.5 Flash</span>
+        <span class="badge">🧠 gemini-3.5-flashh</span>
         <span class="badge">🔗 LangChain</span>
         <span class="badge">🦆 DuckDuckGo</span>
         <span class="badge">🗄️ Supabase</span>

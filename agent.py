@@ -13,7 +13,7 @@ from perfil_usuario import PERFIL_USUARIO
 from tools.guardar_BD import guardar_vacante_db
 from tools.consultar_rag import buscar_en_rag
 
-llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash", temperature=0, max_output_tokens=800)
+llm = ChatGoogleGenerativeAI(model="gemini-3.5-flash", temperature=0, max_output_tokens=1000)
 
 tools = [consultar_historial, buscar_en_internet, guardar_vacante_db, buscar_en_rag]
 
